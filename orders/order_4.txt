@@ -1,0 +1,32 @@
+
+==================================
+🚀 NEW ORDER #4 - Hara Delivery
+==================================
+
+📋 ORDER DETAILS:
+Order ID: #4
+Order Time: February 5, 2026 10:24 PM
+Total Amount: $73.92
+
+👤 CUSTOMER INFORMATION:
+Name: Motuma Abebe
+Phone: 0963423576
+
+📍 DELIVERY INFORMATION:
+Delivery Point: Lina Restaurant - Jimma City Center
+Special Instructions: must be hot
+
+🍕 ORDER ITEMS:
+• 2x Classic Burger - $9.99 each
+• 1x Guder Wine - $8.99 each
+• 1x Injera with Doro Wat - $14.99 each
+• 1x Gourmet Beef Burger - $9.99 each
+• 1x Special Margherita Pizza - $12.99 each
+• 1x Heineken Beer - $3.99 each
+
+💰 ORDER SUMMARY:
+Subtotal: $70.93
+Delivery Fee: $2.99
+Total: $73.92
+
+==================================

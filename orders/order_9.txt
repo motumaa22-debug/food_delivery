@@ -1,0 +1,34 @@
+
+==================================
+🚀 NEW ORDER #9 - Hara Delivery
+==================================
+
+📋 ORDER DETAILS:
+Order ID: #9
+Order Time: February 20, 2026 12:45 PM
+Total Amount: $75.43
+
+👤 CUSTOMER INFORMATION:
+Name: mule daba
+Phone: 0923365471
+
+📍 DELIVERY INFORMATION:
+Delivery Point: Main Campus
+Special Instructions: it is must be hot
+
+🍕 ORDER ITEMS:
+• 1x Pepsi - $2.50 each
+• 1x Injera with Doro Wat - $14.99 each
+• 1x Gourmet Beef Burger - $9.99 each
+• 1x Heineken Beer - $3.99 each
+• 1x Beyayinet - $11.99 each
+• 1x Shiro Wat - $9.99 each
+• 1x Special Margherita Pizza - $12.99 each
+• 1x Guder Wine - $8.99 each
+
+💰 ORDER SUMMARY:
+Subtotal: $72.44
+Delivery Fee: $2.99
+Total: $75.43
+
+==================================

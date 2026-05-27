@@ -1,0 +1,32 @@
+
+==================================
+🚀 NEW ORDER #6 - Hara Delivery
+==================================
+
+📋 ORDER DETAILS:
+Order ID: #6
+Order Time: February 6, 2026 8:18 PM
+Total Amount: $50.44
+
+👤 CUSTOMER INFORMATION:
+Name: Motuma Abebe
+Phone: 0963423576
+
+📍 DELIVERY INFORMATION:
+Delivery Point: Jimma University - Main Campus
+Special Instructions: uytryuio
+
+🍕 ORDER ITEMS:
+• 1x Classic Burger - $9.99 each
+• 1x Pepsi - $2.50 each
+• 1x Injera with Doro Wat - $14.99 each
+• 1x Gourmet Beef Burger - $9.99 each
+• 1x Heineken Beer - $3.99 each
+• 1x Habesha Beer - $5.99 each
+
+💰 ORDER SUMMARY:
+Subtotal: $47.45
+Delivery Fee: $2.99
+Total: $50.44
+
+==================================

@@ -1,0 +1,37 @@
+
+==================================
+🚀 NEW ORDER #10 - Hara Delivery
+==================================
+
+📋 ORDER DETAILS:
+Order ID: #10
+Order Time: March 3, 2026 5:22 PM
+Total Amount: $106.39
+
+👤 CUSTOMER INFORMATION:
+Name: Motuma Abebe
+Phone: 0952833568
+
+📍 DELIVERY INFORMATION:
+Delivery Point: Awetu Area
+Special Instructions: must be hot
+
+🍕 ORDER ITEMS:
+• 1x Pepsi - $2.50 each
+• 1x Injera with Doro Wat - $14.99 each
+• 1x Gourmet Beef Burger - $9.99 each
+• 1x Heineken Beer - $3.99 each
+• 1x Beyayinet - $11.99 each
+• 1x Shiro Wat - $9.99 each
+• 1x Special Margherita Pizza - $12.99 each
+• 2x Guder Wine - $8.99 each
+• 1x Waliya Beer - $4.99 each
+• 1x Chocolate Cake - $6.99 each
+• 1x Classic Burger - $9.99 each
+
+💰 ORDER SUMMARY:
+Subtotal: $103.40
+Delivery Fee: $2.99
+Total: $106.39
+
+==================================

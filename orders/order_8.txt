@@ -1,0 +1,33 @@
+
+==================================
+🚀 NEW ORDER #8 - Hara Delivery
+==================================
+
+📋 ORDER DETAILS:
+Order ID: #8
+Order Time: February 6, 2026 8:54 PM
+Total Amount: $59.44
+
+👤 CUSTOMER INFORMATION:
+Name: Motuma Abebe
+Phone: 0963423576
+
+📍 DELIVERY INFORMATION:
+Delivery Point: Transport Area
+Special Instructions: be hot
+
+🍕 ORDER ITEMS:
+• 1x Pepsi - $2.50 each
+• 1x Injera with Doro Wat - $14.99 each
+• 1x Gourmet Beef Burger - $9.99 each
+• 1x Heineken Beer - $3.99 each
+• 1x Habesha Beer - $5.99 each
+• 1x Beyayinet - $11.99 each
+• 1x Shiro Wat - $9.99 each
+
+💰 ORDER SUMMARY:
+Subtotal: $56.45
+Delivery Fee: $2.99
+Total: $59.44
+
+==================================

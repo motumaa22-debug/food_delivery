@@ -1,0 +1,28 @@
+
+==================================
+🚀 NEW ORDER #2 - Hara Delivery
+==================================
+
+📋 ORDER DETAILS:
+Order ID: #2
+Order Time: February 2, 2026 9:09 PM
+Total Amount: $21.97
+
+👤 CUSTOMER INFORMATION:
+Name: Motuma Abebe
+Phone: 095233568
+
+📍 DELIVERY INFORMATION:
+Delivery Point: Haile Resort - Jimma City
+Special Instructions: be fast
+
+🍕 ORDER ITEMS:
+• 1x Classic Burger - $9.99 each
+• 1x Guder Wine - $8.99 each
+
+💰 ORDER SUMMARY:
+Subtotal: $18.98
+Delivery Fee: $2.99
+Total: $21.97
+
+==================================

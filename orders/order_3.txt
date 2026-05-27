@@ -1,0 +1,31 @@
+
+==================================
+🚀 NEW ORDER #3 - Hara Delivery
+==================================
+
+📋 ORDER DETAILS:
+Order ID: #3
+Order Time: February 2, 2026 9:57 PM
+Total Amount: $59.94
+
+👤 CUSTOMER INFORMATION:
+Name: Motuma Abebe
+Phone: 0963423576
+
+📍 DELIVERY INFORMATION:
+Delivery Point: Jimma University - Main Campus
+Special Instructions: quickly
+
+🍕 ORDER ITEMS:
+• 1x Classic Burger - $9.99 each
+• 1x Guder Wine - $8.99 each
+• 1x Injera with Doro Wat - $14.99 each
+• 1x Gourmet Beef Burger - $9.99 each
+• 1x Special Margherita Pizza - $12.99 each
+
+💰 ORDER SUMMARY:
+Subtotal: $56.95
+Delivery Fee: $2.99
+Total: $59.94
+
+==================================

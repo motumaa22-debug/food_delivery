@@ -1,0 +1,28 @@
+
+==================================
+🚀 NEW ORDER #1 - Hara Delivery
+==================================
+
+📋 ORDER DETAILS:
+Order ID: #1
+Order Time: January 31, 2026 7:38 AM
+Total Amount: $20.48
+
+👤 CUSTOMER INFORMATION:
+Name: motuma abebe
+Phone: 0963423576
+
+📍 DELIVERY INFORMATION:
+Delivery Point: jimma
+Special Instructions: be fast
+
+🍕 ORDER ITEMS:
+• 1x Beef Tibs - $14.99 each
+• 1x Coca Cola - $2.50 each
+
+💰 ORDER SUMMARY:
+Subtotal: $17.49
+Delivery Fee: $2.99
+Total: $20.48
+
+==================================
